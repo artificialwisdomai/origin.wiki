@@ -1,4 +1,4 @@
-This describes the user personas within the Artificial Wisdom™ cloud.
+Describes the user personas within the Artificial Wisdom™ cloud.
 
 | Persona | Role |
 | --- | --- |
