@@ -1,1 +1,1 @@
-Welcome to the origin wiki!
+- [https://stackoverflow.com/questions/18244417/how-do-i-create-some-kind-of-table-of-content-in-github-wiki](Create a table of contents)
