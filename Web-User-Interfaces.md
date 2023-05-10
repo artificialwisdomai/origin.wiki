@@ -1,0 +1,2 @@
+- [oobabooga](https://github.com/oobabooga/text-generation-webui)
+- [Chat GPT Next](https://github.com/Yidadaa/ChatGPT-Next-Web)
