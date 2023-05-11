@@ -1,0 +1,1 @@
+- [Model Scaling](https://www.harmdevries.com/post/model-size-vs-compute-overhead/)
