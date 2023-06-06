@@ -13,6 +13,7 @@ There are essential **package requirements** for OCI's bootable images.
 - [Bring your own Image](https://github.com/oracle-quickstart/oci-byo-image)
 - [Import custom image](https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/importingcustomimagelinux.htm)
 - [Packer Builder Lab](https://github.com/oracle/learning-library/blob/87dacabc932aa7a4e77ad7cfc42d30e06d69c6e3/solutions-library/infrastructure-automation/thunder/9-custom_images/custom-images.md)
+- [Oracle Linux Image Tools](https://github.com/oracle/oracle-linux/tree/main/oracle-linux-image-tools)
 
 ### OCI Whitepapers
 
