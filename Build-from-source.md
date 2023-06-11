@@ -74,7 +74,8 @@ make -C build -j$(nproc) swigfaiss
 - Install `faiss`:
 ```
 make -C build -j$(nproc) install
-(cd build/faiss/python && python setup.py install)
+cd build/faiss/python
+pip install .
 ```
 
 - Add the file `/etc/ld.so.conf.d/aw_intel.conf`:
