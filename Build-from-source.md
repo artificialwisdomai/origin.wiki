@@ -94,10 +94,11 @@ Add the file `/etc/ld.so.conf.d/aw_faiss.conf` with the contents:
 - Finally update the `ld` cache:
 
 ```console 
-$ ldconfig
+sudo ldconfig
 ```
 
 You may find it of value to verify the linking of the final resulting shared object:
+
 ```console
 sdake@beast-05 ~> ldd /usr/local/lib/libfaiss.so
 	linux-vdso.so.1 (0x00007ffc0c5f1000)
