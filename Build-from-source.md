@@ -78,3 +78,16 @@ make -C build -j$(nproc) swigfaiss
 make -C build install
 (cd build/faiss/python && python setup.py install)
 ```
+
+- Add the file `/etc/ld.so.conf.d/aw_intel.conf`:
+
+```
+/opt/intel/oneapi/mkl/2023.1.0/lib/intel64
+```
+
+- Finally update the `ld` cache:
+
+```
+ldconfig
+```
+
