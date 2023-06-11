@@ -27,7 +27,7 @@ We build `faiss` from source as the `pypy` versions of `faiss` don't appear to w
 sdake@beast-05:~/repos$ pip install numpy swig
 ```
 
-Install `NVIDIA CUDA`:
+- Install `NVIDIA CUDA`:
 
 ```
 sdake@beast-05:~ $  curl -LO https://developer.download.nvidia.com/compute/cuda/repos/debian11/x86_64/cuda-keyring_1.1-1_all.deb
@@ -35,11 +35,11 @@ sdake@beast-05:~ sudo apt update
 sdake@beast-05:~ sudo apt install cuda
 ```
 
-Install `Intel OneAPI`:
+- Install `Intel OneAPI`:
 
 I found these [MKL Installation instructions](https://www.intel.com/content/www/us/en/developer/articles/guide/installing-free-libraries-and-python-apt-repo.html) instructions as I went to write this wiki page. They differ and appear aged compared to my environment.
 
-Create `/etc/apt/sources/intel-oneapi.list`:
+- Create `/etc/apt/sources/intel-oneapi.list`:
 
 ```
 deb [signed-by=/usr/share/keyrings/oneapi-archive-keyring.gpg] https://apt.repos.intel.com/oneapi all main
