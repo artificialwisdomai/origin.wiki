@@ -79,10 +79,16 @@ make -C build -j$(nproc) install
 pip install build/faiss/python/dist/faiss-1.7.4-py3-none-any.whl
 ```
 
-- Add the file `/etc/ld.so.conf.d/aw_intel.conf`:
+- Add the file `/etc/ld.so.conf.d/aw_intel.conf` with the contents:
 
 ```
 /opt/intel/oneapi/mkl/2023.1.0/lib/intel64
+```
+
+Add the file `/etc/ld.so.conf.d/aw_faiss.conf` with the contents:
+
+```
+/usr/local/llib
 ```
 
 - Finally update the `ld` cache:
@@ -90,4 +96,25 @@ pip install build/faiss/python/dist/faiss-1.7.4-py3-none-any.whl
 ```console 
 $ ldconfig
 ```
+
+You may find it of value to verify the linking of the final resulting shared object:
+```console
+sdake@beast-05 ~> ldd /usr/local/lib/libfaiss.so
+	linux-vdso.so.1 (0x00007ffc0c5f1000)
+	libmkl_intel_lp64.so.2 => /opt/intel/oneapi/mkl/2023.1.0/lib/intel64/libmkl_intel_lp64.so.2 (0x00007fcbbcf7b000)
+	libmkl_sequential.so.2 => /opt/intel/oneapi/mkl/2023.1.0/lib/intel64/libmkl_sequential.so.2 (0x00007fcbbb56f000)
+	libmkl_core.so.2 => /opt/intel/oneapi/mkl/2023.1.0/lib/intel64/libmkl_core.so.2 (0x00007fcbb718e000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007fcbb716c000)
+	libcudart.so.12 => /usr/local/cuda/targets/x86_64-linux/lib/libcudart.so.12 (0x00007fcbb6ec5000)
+	libcublas.so.12 => /usr/local/cuda/targets/x86_64-linux/lib/libcublas.so.12 (0x00007fcbb063e000)
+	libgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1 (0x00007fcbb05fc000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007fcbb042f000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007fcbb02eb000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007fcbb02d1000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fcbb00fd000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007fcbc2527000)
+	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007fcbb00f7000)
+	librt.so.1 => /lib/x86_64-linux-gnu/librt.so.1 (0x00007fcbb00eb000)
+	libcublasLt.so.12 => /usr/local/cuda/targets/x86_64-linux/lib/libcublasLt.so.12 (0x00007fcb8e121000)
+````
 
