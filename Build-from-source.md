@@ -69,13 +69,16 @@ If you have multiple `blas` libraries installed, you may find it wise to set the
 ```
 make -C build -j$(nproc) faiss
 make -C build -j$(nproc) swigfaiss
+pushd build/faiss/python;python3 setup.py bdist_wheel;popd
+```
+
 ```
 
 - Install `faiss`:
+
 ```
 make -C build -j$(nproc) install
-cd build/faiss/python
-pip install .
+pip install build/faiss/python/dist/faiss-1.7.4-py3-none-any.whl
 ```
 
 - Add the file `/etc/ld.so.conf.d/aw_intel.conf`:
