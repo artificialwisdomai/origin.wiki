@@ -29,7 +29,7 @@ pip install numpy swig
 
 - Install `NVIDIA CUDA`:
 
-```
+```console
 curl -LO https://developer.download.nvidia.com/compute/cuda/repos/debian11/x86_64/cuda-keyring_1.1-1_all.deb
 sudo apt update
 sudo apt install cuda
@@ -39,26 +39,26 @@ sudo apt install cuda
 
 Add an `apt` repo [described here from Intel](https://www.intel.com/content/www/us/en/docs/oneapi/installation-guide-linux/2023-0/apt.html).
 
-```
+```console
 sudo apt install intel-basekit
 ```
 
 - Clone the latest main of `faiss`:
 
-```bash
+```console
 git clone https://github.com/facebookresearch/faiss
 ```
 
 - Set environment's PATH and override it all with the Intel OneAPI environment loader:
 
-```
+```console
 export PATH=$PATH:$HOME/.local/bin:/usr/local/cuda/bin
 source /opt/intel/oneapi/setvars.sh
 ```
 
 - Configure `faiss` using `cmake`:
 
-```
+```console
 cmake -B build . -DBUILD_SHARED_LIBS=ON -DFAISS_ENABLE_GPU=ON -DFAISS_ENABLE_PYTHON=ON -DFAISS_ENABLE_RAFT=OFF -DBUILD_TESTING=ON -DBUILD_SHARED_LIBS=ON -DFAISS_ENABLE_C_API=ON -DCMAKE_BUILD_TYPE=Release -DFAISS_OPT_LEVEL=avx2
 ```
 
@@ -66,7 +66,7 @@ If you have multiple `blas` libraries installed, you may find it wise to set the
 
 - Build `faiss`:
 
-```
+```console
 make -C build -j$(nproc) faiss
 make -C build -j$(nproc) swigfaiss
 pushd build/faiss/python;python3 setup.py bdist_wheel;popd
@@ -74,7 +74,7 @@ pushd build/faiss/python;python3 setup.py bdist_wheel;popd
 
 - Install `faiss`:
 
-```
+```console
 make -C build -j$(nproc) install
 pip install build/faiss/python/dist/faiss-1.7.4-py3-none-any.whl
 ```
