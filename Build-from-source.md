@@ -72,8 +72,6 @@ make -C build -j$(nproc) swigfaiss
 pushd build/faiss/python;python3 setup.py bdist_wheel;popd
 ```
 
-```
-
 - Install `faiss`:
 
 ```
