@@ -24,7 +24,7 @@ We build `faiss` from source as the `pypy` versions of `faiss` don't appear to w
 - Install python dependencies:
 
 ```
-sdake@beast-05:~/repos$ pip install numpy swig
+pip install numpy swig
 ```
 
 - Install `NVIDIA CUDA`:
