@@ -73,7 +73,7 @@ make -C build -j$(nproc) swigfaiss
 
 - Install `faiss`:
 ```
-make -C build install
+make -C build -j$(nproc) install
 (cd build/faiss/python && python setup.py install)
 ```
 
