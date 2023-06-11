@@ -37,13 +37,10 @@ sudo apt install cuda
 
 - Install `Intel OneAPI`:
 
-I found these [MKL Installation instructions](https://www.intel.com/content/www/us/en/developer/articles/guide/installing-free-libraries-and-python-apt-repo.html) instructions as I went to write this wiki page. They differ and appear aged compared to my environment.
-
-- Create `/etc/apt/sources/intel-oneapi.list`:
+Add an `apt` repo [described here from Intel](https://www.intel.com/content/www/us/en/docs/oneapi/installation-guide-linux/2023-0/apt.html).
 
 ```
-deb [signed-by=/usr/share/keyrings/oneapi-archive-keyring.gpg] https://apt.repos.intel.com/oneapi all main
-```
+sudo apt install intel-basekit
 
 - Clone the latest main of `faiss`:
 
