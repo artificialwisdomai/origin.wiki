@@ -71,10 +71,10 @@ If you have multiple `blas` libraries installed, you may find it wise to set the
 ```
 make -C build -j$(nproc) faiss
 make -C build -j$(nproc) swigfaiss
-(cd build/faiss/python && python setup.py install)
 ```
 
 - Install `faiss`:
 ```
 make -C build install
+(cd build/faiss/python && python setup.py install)
 ```
