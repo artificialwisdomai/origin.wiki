@@ -85,7 +85,7 @@ make -C build install
 
 - Finally update the `ld` cache:
 
-```
-ldconfig
+```console 
+$ ldconfig
 ```
 
