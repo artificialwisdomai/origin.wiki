@@ -30,9 +30,9 @@ sdake@beast-05:~/repos$ pip install numpy swig
 - Install `NVIDIA CUDA`:
 
 ```
-sdake@beast-05:~ $  curl -LO https://developer.download.nvidia.com/compute/cuda/repos/debian11/x86_64/cuda-keyring_1.1-1_all.deb
-sdake@beast-05:~ sudo apt update
-sdake@beast-05:~ sudo apt install cuda
+curl -LO https://developer.download.nvidia.com/compute/cuda/repos/debian11/x86_64/cuda-keyring_1.1-1_all.deb
+sudo apt update
+sudo apt install cuda
 ```
 
 - Install `Intel OneAPI`:
@@ -48,14 +48,14 @@ deb [signed-by=/usr/share/keyrings/oneapi-archive-keyring.gpg] https://apt.repos
 - Clone the latest main of `faiss`:
 
 ```
-sdake@beast-05:~/repos$ git clone https://github.com/facebookresearch/faiss
+git clone https://github.com/facebookresearch/faiss
 ```
 
 - Set environment's PATH and override it all with the Intel OneAPI environment loader:
 
 ```
-sdake@beast-05:~/repos$ export PATH=$PATH:$HOME/.local/bin:/usr/local/cuda/bin
-sdake@beast-05:~/repos/faiss$ source /opt/intel/oneapi/setvars.sh
+export PATH=$PATH:$HOME/.local/bin:/usr/local/cuda/bin
+source /opt/intel/oneapi/setvars.sh
 ```
 
 - Configure `faiss` using `cmake`:
@@ -69,8 +69,8 @@ If you have multiple `blas` libraries installed, you may find it wise to set the
 - Build `faiss`:
 
 ```
-make -C build -j faiss
-make -C build -j swigfaiss
+make -C build -j$(nproc) faiss
+make -C build -j$(nproc) swigfaiss
 (cd build/faiss/python && python setup.py install)
 ```
 
