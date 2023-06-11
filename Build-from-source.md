@@ -41,10 +41,11 @@ Add an `apt` repo [described here from Intel](https://www.intel.com/content/www/
 
 ```
 sudo apt install intel-basekit
+```
 
 - Clone the latest main of `faiss`:
 
-```
+```bash
 git clone https://github.com/facebookresearch/faiss
 ```
 
