@@ -88,7 +88,7 @@ pip install build/faiss/python/dist/faiss-1.7.4-py3-none-any.whl
 Add the file `/etc/ld.so.conf.d/aw_faiss.conf` with the contents:
 
 ```
-/usr/local/llib
+/usr/local/lib
 ```
 
 - Finally update the `ld` cache:
