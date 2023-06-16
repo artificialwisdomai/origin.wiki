@@ -1,8 +1,9 @@
-Describes the user personas within the Artificial Wisdom™ cloud.
+Description of the user personas for the Artificial Wisdom™ cloud product offering.
 
 | Persona | Role |
 | --- | --- |
-| Data scientist | This individual analyzes and interprets data. |
-| AI practitioner | This individual builds and improves generative models in development. |
-| Production engineer | This individual delivers and maintains generative models in production. |
-| Application engineer | This individual consumes generative models within their implementations to deliver value to customers. |
+| Data scientist | This individual analyzes and interprets datasets. |
+| AI practitioner | This individual designs, develops, and validates generative models. |
+| Production engineer | This individual delivers and maintains **production** generative models. |
+| Application engineer | This individual designs, develops, and validates applications consuming generative models. |
+| Platform engineer | This individual designs, develops, and validates the Artificial Wisdom platform. |
