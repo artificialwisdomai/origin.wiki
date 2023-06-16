@@ -11,9 +11,10 @@ To simplify project management, we version DOD using a monotonically increasing 
 
 ## 0
 
-- A PR has been submitted that meets all AC.
+- One or more PRs have been submitted that meet all AC.
 - One or more PRs have been reviewed that meet all AC.
 - One or more PRs have been merged that meet all AC.
-- Some limited unit testing has been implemented.
-- Any outstanding issues, also known as technical debt, have been recorded in the issue tracker.
+- Limited unit testing has been implemented. For now, testing overrides may be stated within the AC.
+- Any outstanding issues (i.e. technical debt), have been recorded as new issues.
+- A tome demo not exceeding three minutes in length has been recorded.
 - Apply the wisdom in the [Contribution Guide Guidelines](https://github.com/artificialwisdomai/origin/blob/main/CONTRIBUTING.md).
