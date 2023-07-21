@@ -1,5 +1,3 @@
-# Artificial Wisdom™ platform packages
-
 Contains development notes for Debian to build [https://github.com/artificialwisdomai/origin/tree/main/platform/packages/**](https://github.com/artificialwisdomai/origin/tree/main/platform/packages/**).
 
 # Debian upstream documentation
