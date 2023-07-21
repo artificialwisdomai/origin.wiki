@@ -1,14 +1,11 @@
-# Introduction
+# Artificial Wisdom™ platform packages
 
 Contains development notes for Debian to build [https://github.com/artificialwisdomai/origin/tree/main/platform/packages/**](https://github.com/artificialwisdomai/origin/tree/main/platform/packages/**).
-
 
 # Debian upstream documentation
 - [Debian upstream Packaging Introduction](https://wiki.debian.org/Packaging/Intro?action=show&redirect=IntroDebianPackaging).
 - [Debian upstream reference packages](https://salsa.debian.org/deeplearning-team/).
 - [Debian packaging tutorial](https://wiki.debian.org/BuildingTutorial).
-
-https://github.com/artificialwisdomai/origin/tree/main/platform
 
 # Artificial Wisdom™ Packages
 
