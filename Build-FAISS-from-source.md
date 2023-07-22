@@ -59,7 +59,7 @@ source /opt/intel/oneapi/setvars.sh
 - Configure `faiss` using `cmake`:
 
 ```console
-cmake -B build . -DBUILD_SHARED_LIBS=ON -DFAISS_ENABLE_GPU=ON -DFAISS_ENABLE_PYTHON=ON -DFAISS_ENABLE_RAFT=OFF -DBUILD_TESTING=ON -DBUILD_SHARED_LIBS=ON -DFAISS_ENABLE_C_API=ON -DCMAKE_BUILD_TYPE=Release -DFAISS_OPT_LEVEL=avx2 -Wno-dev
+cmake -B build . -DBUILD_SHARED_LIBS=ON -DFAISS_ENABLE_GPU=ON -DFAISS_ENABLE_PYTHON=ON -DFAISS_ENABLE_RAFT=OFF -DBUILD_TESTING=ON -DBUILD_SHARED_LIBS=ON -DFAISS_ENABLE_C_API=ON -DCMAKE_BUILD_TYPE=Release -DFAISS_OPT_LEVEL=avx2 -Wno-dev -DCMAKE_INSTALL_PREFIX=$HOME/target/faiss
 ```
 
 If you have multiple `blas` libraries installed, you may find it wise to set the `blas` [library type](https://cmake.org/cmake/help/latest/module/FindBLAS.html#blas-lapack-vendors) by adding the `cmake` override `-DBLA_VENDOR=Intel10_64_dyn`. Please note `RAFT` has its own `chain-of-pain` dependency requirements. Maybe alter.
