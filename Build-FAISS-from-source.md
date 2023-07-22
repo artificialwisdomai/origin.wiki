@@ -83,14 +83,10 @@ pip install build/faiss/python/dist/faiss-1.7.4-py3-none-any.whl
 - Add the file `/etc/ld.so.conf.d/aw_intel.conf` with the contents:
 
 ```
-/opt/intel/oneapi/mkl/2023.1.0/lib/intel64
-```
+wise@wise-a40x1-1:~/repos/cmake$ cat /etc/ld.so.conf.d/artificial_wisdom-oneapi.conf
+/opt/intel/oneapi/mkl/latest/lib/intel64
+/opt/intel/oneapi/compiler/2023.2.0/linux/compiler/lib/intel64_lin```
 
-Add the file `/etc/ld.so.conf.d/aw_faiss.conf` with the contents:
-
-```
-/usr/local/lib
-```
 
 - Finally update the `ld` cache:
 
