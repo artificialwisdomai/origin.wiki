@@ -16,5 +16,5 @@ To simplify project management, we version DOD using a monotonically increasing 
 - One or more PRs have been merged that meet all AC.
 - Limited unit testing has been implemented. For now, testing overrides may be stated within the AC.
 - Any outstanding issues (i.e. technical debt), have been recorded as new issues.
-- A Screencast(e.g Loom) demo not exceeding three minutes in length has been recorded and stored in the issue tracker.
+- A [Loom Recorded Demo](https://www.loom.com/looms/videos) not exceeding three minutes stored in issue tracker.
 - Apply the wisdom in the [Contribution Guide Guidelines](https://github.com/artificialwisdomai/origin/blob/main/CONTRIBUTING.md).
