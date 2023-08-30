@@ -29,9 +29,11 @@
 - Deterministic approximations using unsupervised domain adaptation
   - [Arxiv - paper may be coming]
   - [Arxiv](https://arxiv.org/abs/2212.07585)
-- Asynchronous inferencing
+- Asynchronous inferencing / preemption
   - [Reddit](https://www.reddit.com/r/rust/comments/m1083p/processing_a_batch_of_requests_for_deep_learning/
 )
+  - [Medium](https://medium.com/@ngoodger_7766/fast-gpu-based-pytorch-model-serving-in-100-lines-of-python-9ad3ebd0a1d9)
+
 - Property Distillation
 - Geometry Distillation
   - [arxiv](https://arxiv.org/abs/1905.04538)
