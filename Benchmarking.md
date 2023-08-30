@@ -6,6 +6,7 @@
 ](https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html)
 - [NVIDIA GPU Performance Background User's Guide](https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/index.html)
 - [Guide](https://pytorch.org/tutorials/recipes/recipes/tuning_guide.html)
+- [CUDA](https://pytorch.org/docs/stable/notes/cuda.html)
 
 
 ## CUDA Threading Model:
