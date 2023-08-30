@@ -7,19 +7,14 @@
 
 CUDA Threading Model:
 
-```mermaid
-
 [1] GPU Performance Background User's Guide
 
 - Knowledge Distillation
   - [Pytorch](https://github.com/pytorch/vision/blob/master/torchvision/models/distillation.py)
   - [Arxiv](https://arxiv.org/abs/1503.02531)
-
 - Transfer Learning
   - [Pytorch](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html)
   - [Pytroch](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html#load-data)
-  - [Arxiv](
-
 - Batch Normalization
   - [Pytorch](https://pytorch.org/docs/stable/nn.html#batchnorm)
 - Attention
@@ -32,7 +27,7 @@ CUDA Threading Model:
 - Asynchronous inferencing
   - [Reddit](https://www.reddit.com/r/rust/comments/m1083p/processing_a_batch_of_requests_for_deep_learning/
 )
-- Property dist
+- Property Distillation
 - Geometry Distillation
   - [arxiv](https://arxiv.org/abs/1905.04538)
 - Future
