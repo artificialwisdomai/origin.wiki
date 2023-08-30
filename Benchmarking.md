@@ -36,8 +36,9 @@
 
 - Property Distillation
 - Geometry Distillation
-  - [arxiv](https://arxiv.org/abs/1905.04538)
+  - [Arxiv](https://arxiv.org/abs/1905.04538)
 - Future
+  - [ACM](https://dl.acm.org/doi/abs/10.1145/3373376.3378514)
   - [Arxiv](https://arxiv.org/abs/2303.07669) 
   - [Arxiv](https://arxiv.org/abs/2303.07666)
   - [Arxiv](https://arxiv.org/abs/1711.08683)
