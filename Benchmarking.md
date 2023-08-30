@@ -11,5 +11,38 @@ CUDA Threading Model:
 
 [1] GPU Performance Background User's Guide
 
-- [Linformer](https://github.com/tatp22/linformer-pytorch)
-- [Linformer](https://paperswithcode.com/paper/linformer-self-attention-with-linear)
+- Knowledge Distillation
+  - [Pytorch](https://github.com/pytorch/vision/blob/master/torchvision/models/distillation.py)
+  - [Arxiv](https://arxiv.org/abs/1503.02531)
+
+- Transfer Learning
+  - [Pytorch](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html)
+  - [Pytroch](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html#load-data)
+  - [Arxiv](
+
+- Batch Normalization
+  - [Pytorch](https://pytorch.org/docs/stable/nn.html#batchnorm)
+- Attention
+  - [einsum](https://theaisummer.com/einsum-attention/)
+  - [Linformer](https://github.com/tatp22/linformer-pytorch)
+  - [Linformer](https://paperswithcode.com/paper/linformer-self-attention-with-linear)
+- Deterministic approximations using unsupervised domain adaptation
+  - [Arxiv - paper may be coming]
+  - [Arxiv](https://arxiv.org/abs/2212.07585)
+- Asynchronous inferencing
+  - [Reddit](https://www.reddit.com/r/rust/comments/m1083p/processing_a_batch_of_requests_for_deep_learning/
+)
+- Property dist
+- Geometry Distillation
+  - [arxiv](https://arxiv.org/abs/1905.04538)
+- Future
+  - [Arxiv](https://arxiv.org/abs/2303.07669)
+  - [Arxiv](https://arxiv.org/abs/2303.07666)
+  - [Arxiv](https://arxiv.org/abs/1711.08683)
+  - [Bridge Sampling[(https://arxiv.org/abs/1707.07971)
+  - [Google Scolar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Zw1PJ8AAAAJ&cstart=20&pagesize=80&citation_for_view=4Zw1PJ8AAAAJ:9ZlFYXVOiuMC)
+
+* Measurement
+
+- [Deci.AI measure inferencing](https://deci.ai/blog/measure-inference-time-deep-neural-networks/)
+
