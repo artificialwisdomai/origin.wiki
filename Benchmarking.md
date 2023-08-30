@@ -1,3 +1,5 @@
+# Overview
+
 - [Comparing long-range context attention](https://github.com/google-research/long-range-arena)
 - [NVIDIA CUDA Performance](https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/index.html#understand-perf)
 - [NVIDIA Matrix Multiplication Background User's Guide
@@ -5,9 +7,11 @@
 - [NVIDIA GPU Performance Background User's Guide
 ](https://docs.nvidia.com/deeplearning/performance/dl-performance-gpu-background/index.html)
 
-CUDA Threading Model:
+## CUDA Threading Model:
 
 [1] GPU Performance Background User's Guide
+
+## Inference
 
 - Knowledge Distillation
   - [Pytorch](https://github.com/pytorch/vision/blob/master/torchvision/models/distillation.py)
@@ -37,7 +41,7 @@ CUDA Threading Model:
   - [Bridge Sampling[(https://arxiv.org/abs/1707.07971)
   - [Google Scolar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Zw1PJ8AAAAJ&cstart=20&pagesize=80&citation_for_view=4Zw1PJ8AAAAJ:9ZlFYXVOiuMC)
 
-* Measurement
+# Measurement
 
 - [Deci.AI measure inferencing](https://deci.ai/blog/measure-inference-time-deep-neural-networks/)
 
