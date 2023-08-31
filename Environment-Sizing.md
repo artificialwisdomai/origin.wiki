@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | HTML5 Server | https://chat.artificialwisdom.cloud:443 | activated | 
 | Load Balancing | https://api.artificialwisdom.cloud:443 | DNS not activated |
-[ Inference Server | None | not applicable |
+| Inference Server | None | not applicable |
 
 
 ### [TODO](Server of Inference)
