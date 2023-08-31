@@ -53,9 +53,9 @@ To improve performance, you need to prove it.
 
 ## Tools
 
-Currently, our recommendation is to use `Kineto` to profile CUDA, `Tensorboard` to analyze performance, and the `tensorboard profiler plugin` as integration glue.
+Currently, our recommendation is to use `Kineto` to profile `Pytorch` based ML/AI implementations, `Tensorboard` to analyze performance with visualization, and the `tensorboard profiler plugin` as integration glue. `Kineto` profiles `CUDA` and `CPU` well enough. `perf` is superior, although i am unaware of any `perf` integration with `CUDA` or `PyTorch`.
 
-- [Holistic trace analysis - looks very well done](https://hta.readthedocs.io/en/latest/)
+- [Holistic trace analysis - looks very well done, a must to eval](https://hta.readthedocs.io/en/latest/)
 - [Perf is always exceptional and improves, like a fine wine, with age](https://en.wikipedia.org/wiki/Perf_(Linux))
 - [TensorBoard Visualization](https://www.tensorflow.org/tensorboard/get_started)
 - [Pytorch Tensorboard profiler](https://github.com/pytorch/tutorials/blob/main/intermediate_source/tensorboard_profiler_tutorial.py#L38)
