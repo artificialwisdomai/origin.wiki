@@ -6,8 +6,8 @@
 | --- | --- | --- | --- | --- |
 | [server](http://129.153.195.105:9080/redoc) of Inference | [`oci-BM.GPU.A10 shape`](https://docs.oracle.com/en-us/iaas/Content/Compute/References/computeshapes.htm#bm-gpu) | Oracle [US West Cloud Region](https://www.oracle.com/cloud/public-cloud-regions/) | 129.153.195.105:9080 | [API](http://129.153.195.105:9080/redoc) |
 | Ingress [server](https://144.24.57.25:80/) | [`oci-network-load-balancer`](https://docs.oracle.com/en-us/iaas/Content/NetworkLoadBalancer/introducton.htm) -> [future.step()](https://istio.io/latest/docs/tasks/traffic-management/ingress/ingress-control/)| Oracle Cloud US West | 144.24.57.25:80 | No API, [Lifecycle API](https://docs.oracle.com/en-us/iaas/Content/NetworkLoadBalancer/introducton.htm) |
-| HTML5 Server | Vercel Serverless Package | Global CDN |  [Need IP Reservation](https://docs.oracle.com/en-us/iaas/compute-cloud-at-customer/topics/network/assingning-a-reserved-public-ip-address-to-an-instance.htm):443 | [API](https://vercel.com/artificalwisdom/chat-web) |
-| HTML5 Web Client | n/a | local | n/a | none |
+| HTML5 Server | Vercel Serverless Package | Global CDN | [Need IP Reservation](https://docs.oracle.com/en-us/iaas/compute-cloud-at-customer/topics/network/assingning-a-reserved-public-ip-address-to-an-instance.htm):443 | [API](https://vercel.com/artificalwisdom/chat-web) |
+| HTML5 Web Client | not applicable | local | not applicable | none |
 
 
 ## Endpoint List
@@ -16,7 +16,7 @@
 | --- | --- | ---
  || HTML5 Server | https://chat.artificialwisdom.cloud:443 | activated | 
 | Load Balancing | https://api.artificialwisdom.cloud:443 | DNS not activated |
-[ Inference Server | None needed | n/a |
+[ Inference Server | None | not applicable |
 
 
 ### Shape properties (TODO)
