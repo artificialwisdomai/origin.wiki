@@ -20,7 +20,8 @@
 
 ## Resources
 
-Detailed definition of [resources within our system](https://github.com/kubernetes/design-proposals-archive/blob/main/architecture/resource-management.md) |
+Detailed definition of [resources within our system](https://github.com/kubernetes/design-proposals-archive/blob/main/architecture/resource-management.md)
+
 ### InferenceServer
 
 - 2 (two) Physical NICs
