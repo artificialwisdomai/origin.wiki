@@ -167,4 +167,8 @@ xformers                   0.0.21
 
 ## `vllm` Performance Results
 
-### inferencing `llama2: 7B-Chat`
+### Inference Performance Study
+
+Model: [meta-llama/llama-2-7b-chat-hf](https://huggingface.co/meta-llama/Llama-2-7b-chat-hf)
+Study Author: [Steven Dake](mailto:steve@computelify.com)
+License: All ArtificialWisdom.cloud wiki pages are licensed with [CC by-nd 4.0](https://creativecommons.org/licenses/by-nd/4.0/)
