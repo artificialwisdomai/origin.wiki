@@ -49,5 +49,28 @@
 
 # Measurement
 
-- [Deci.AI measure inferencing](https://deci.ai/blog/measure-inference-time-deep-neural-networks/)
+To improve performance, you need to prove it.
 
+## Tools
+
+Currently, our recommendation is to use `Kineto` to profile CUDA, `Tensorboard` to analyze performance, and the `tensorboard profiler plugin` as integration glue.
+
+- [Holistic trace analysis - looks very well done](https://hta.readthedocs.io/en/latest/)
+- [Perf is always exceptional and improves, like a fine wine, with age](https://en.wikipedia.org/wiki/Perf_(Linux))
+- [TensorBoard Visualization](https://www.tensorflow.org/tensorboard/get_started)
+- [Pytorch Tensorboard profiler](https://github.com/pytorch/tutorials/blob/main/intermediate_source/tensorboard_profiler_tutorial.py#L38)
+- [Pytorch Profiler](https://github.com/pytorch/pytorch/blob/main/torch/profiler/profiler.py#L94)
+
+## Profile requirements.txt
+
+```
+ubuntu@20230828-gpudev:~/profile$ cat requirements.txt
+tensorboard
+torch_tb_profiler
+vllm
+tensorboard-plugin-profile
+--extra-index-url https://download.pytorch.org/whl/nightly/cu118
+torch
+```
+
+## Results
