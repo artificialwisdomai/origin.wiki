@@ -4,10 +4,10 @@
 
 | role | resource | region | port | IP Address | API |
 | --- | --- | 
-| [server](http://129.153.195.105:9080/redoc) of Inference | BM.GPU.[A10 shape](https://docs.oracle.com/en-us/iaas/Content/Compute/References/computeshapes.htm#bm-gpu) | Oracle [US West Cloud Region](https://www.oracle.com/cloud/public-cloud-regions/) | 9080 | [API](http://129.153.195.105:9080/redoc) |
-| Load Balancing [server](https://144.24.57.25:80/) | [`network-load-balancer`](https://docs.oracle.com/en-us/iaas/Content/NetworkLoadBalancer/introducton.htm) | 80 | 144.24.57.25 | No API, [Lifecycle](https://docs.oracle.com/en-us/iaas/Content/NetworkLoadBalancer/introducton.htm) |
-| [HTML5 Server] | Vercel Serverless Package | Global CDN | 443 | Reservd [IP needed](https://docs.oracle.com/en-us/iaas/compute-cloud-at-customer/topics/network/assingning-a-reserved-public-ip-address-to-an-instance.htm) | [API](https://vercel.com/artificalwisdom/chat-web) |
-| Web Client | n/a | local | n/a | n/a | none |
+| [server](http://129.153.195.105:9080/redoc) of Inference | [`oci-BM.GPU.A10 shape`](https://docs.oracle.com/en-us/iaas/Content/Compute/References/computeshapes.htm#bm-gpu) | Oracle [US West Cloud Region](https://www.oracle.com/cloud/public-cloud-regions/) | 9080 | [API](http://129.153.195.105:9080/redoc) |
+| Ingress [server](https://144.24.57.25:80/) | [`oci-network-load-balancer`](https://docs.oracle.com/en-us/iaas/Content/NetworkLoadBalancer/introducton.htm) -> [future.step()](https://istio.io/latest/docs/tasks/traffic-management/ingress/ingress-control/)| Oracle Cloud US West | 80 | 144.24.57.25 | No API, [Lifecycle](https://docs.oracle.com/en-us/iaas/Content/NetworkLoadBalancer/introducton.htm) |
+| HTML5 Server | Vercel Serverless Package | Global CDN | 443 | [Need IP Reservation](https://docs.oracle.com/en-us/iaas/compute-cloud-at-customer/topics/network/assingning-a-reserved-public-ip-address-to-an-instance.htm) | [API](https://vercel.com/artificalwisdom/chat-web) |
+| HTML5 Web Client | n/a | local | n/a | n/a | none |
 
 
 ## Endpoint List
