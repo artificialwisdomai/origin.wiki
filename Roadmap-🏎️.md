@@ -169,6 +169,6 @@ xformers                   0.0.21
 
 ### Inference Performance Study
 
-Model: [meta-llama/llama-2-7b-chat-hf](https://huggingface.co/meta-llama/Llama-2-7b-chat-hf)
-Study Author: [Steven Dake](mailto:steve@computelify.com)
-License: All ArtificialWisdom.cloud wiki pages are licensed with [CC by-nd 4.0](https://creativecommons.org/licenses/by-nd/4.0/)
+- Model: [meta-llama/llama-2-7b-chat-hf](https://huggingface.co/meta-llama/Llama-2-7b-chat-hf)
+- Study Author: [Steven Dake](mailto:steve@computelify.com)
+- License: [CC-BY-ND-4.0](https://creativecommons.org/licenses/by-nd/4.0/).
