@@ -19,7 +19,7 @@
 [ Inference Server | None | not applicable |
 
 
-### Shape properties (TODO)
+### [TODO](Server of Inference)
 
 - 2 (two) Physical NICs
 - 256 (two-hundred-fifty-six) Virtual NICs
