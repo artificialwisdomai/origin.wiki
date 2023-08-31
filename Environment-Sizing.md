@@ -18,8 +18,10 @@
 | Load Balancing | https://api.artificialwisdom.cloud:443 | DNS not activated |
 | Inference Server | None | not applicable |
 
+## Resources
 
-### [TODO](Server of Inference)
+Detailed definition of [resources within our system](https://github.com/kubernetes/design-proposals-archive/blob/main/architecture/resource-management.md) |
+### InferenceServer
 
 - 2 (two) Physical NICs
 - 256 (two-hundred-fifty-six) Virtual NICs
