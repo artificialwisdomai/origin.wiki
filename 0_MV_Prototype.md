@@ -2,7 +2,7 @@
 
 ## Life of Request
 
-Documenting this is essential. @corbin, are you willing to make a diagram using `mermaid` wiki markdown syntax and place in this section?
+Documenting this is essential. @MostAwesomeDude, are you willing to make a diagram using `mermaid` wiki markdown syntax and place in this section?
 
 ## Resource list
 
