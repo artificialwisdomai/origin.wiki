@@ -6,7 +6,7 @@ Documenting this is essential. @MostAwesomeDude, are you willing to make a diagr
 
 ## Resource list
 
-| resource | parent resource | region | endpoint | API |
+| resource | parent resource | region | endpoints | API |
 | --- | --- | --- | --- | --- |
 | [InferenceServer](http://129.153.195.105:9080/redoc) | [`oci-BM.GPU.A10 shape`](https://docs.oracle.com/en-us/iaas/Content/Compute/References/computeshapes.htm#bm-gpu) | Oracle [US West Cloud Region](https://www.oracle.com/cloud/public-cloud-regions/) | [129.153.195.105:9080](129.153.195.105:9080) | [API](http://129.153.195.105:9080/redoc) |
 | Ingress [server](https://144.24.57.25:80/) | [`oci-network-load-balancer`](https://docs.oracle.com/en-us/iaas/Content/NetworkLoadBalancer/introducton.htm) -> [resource_ingress.step()](https://istio.io/latest/docs/tasks/traffic-management/ingress/ingress-control/)| Oracle Cloud US West | 144.24.57.25:80, 144.24.57.25:443 | No API, [Lifecycle API](https://docs.oracle.com/en-us/iaas/Content/NetworkLoadBalancer/introducton.htm) |
