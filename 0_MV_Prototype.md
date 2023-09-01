@@ -19,8 +19,14 @@ Documenting this is essential. @MostAwesomeDude, are you willing to make a diagr
 | role | FQDN Endpoint | status |
 | --- | --- | --- |
 | HTML5 Server | https://chat.artificialwisdom.cloud:443 | activated | 
-| Load Balancing | https://api.artificialwisdom.cloud:443 | DNS not activated |
+| Ingress Service to multiple routes | https://api.artificialwisdom.cloud:443 | DNS not activated |
 | Inference Server | None | not applicable |
+
+## Public Routes List
+
+Documents routes exposed on the ingress role.
+
+**TODO**
 
 ## Resources
 
