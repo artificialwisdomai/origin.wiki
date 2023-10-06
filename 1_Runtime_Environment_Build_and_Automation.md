@@ -4,12 +4,25 @@ Our baseline [runtime environment](https://github.com/artificialwisdomai/origin/
 
 # Structure
 
-This baseline runtime environment is then further customized by installing various components.
+This baseline runtime environment is then further customized by installing essential runtime dependencies.
 
-The runtime environment components include:
+These include:
 
-- Docker runtime with `buildx`
-- NVIDIA CUDA 12.2
+
+| Manufacturer | Product | From Source | Source Complications | Done |
+| --- | --- | --- | --- | --- |
+| Docker | buildx | [Docker Inc.](https://docs.docker.com/engine/install/debian/) | N/A | ✅ |
+| NVIDIA | CUDA | [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads) | N/A | ✅ | 
+| Intel | Math Kernel Libraries | [Intel Libraries](https://www.intel.com/content/www/us/en/docs/onemkl/get-started-guide/2023-0/overview.html#GUID-502B5249-50AE-4E42-966F-3A5446666E08) | N/A / NO | ? |
+| Facebook | FAISS | [Facebook FAISS](https://engineering.fb.com/2017/03/29/data-infrastructure/faiss-a-library-for-efficient-similarity-search/) | No | ✅ |
+
+Of interest:
+https://github.com/tunib-ai/parallelformers
+
+
+** N/P indicates impossible because source code is not available
+**
+ CUDA 12.2
 - Intel Math Kernel Libraries
 - Facebook FAISS
 
