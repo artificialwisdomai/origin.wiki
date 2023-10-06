@@ -14,7 +14,7 @@ Fundamental runtime dependencies:
 | NVIDIA | CUDA | [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads) | None | ✅ | 
 | Intel | Math Kernel Libraries | [Intel Libraries](https://www.intel.com/content/www/us/en/docs/onemkl/get-started-guide/2023-0/overview.html#GUID-502B5249-50AE-4E42-966F-3A5446666E08) | Maybe, or don't build | ? |
 | Facebook | FAISS | [Facebook FAISS](https://engineering.fb.com/2017/03/29/data-infrastructure/faiss-a-library-for-efficient-similarity-search/) | [Built!](https://github.com/artificialwisdomai/origin/tree/main/platform/packaging/build/faiss) | ✅ |
-| Linux Foundation | Pytorch | [Pytorch from source](https://github.com/pytorch/pytorch#from-source) | None | [Built!](https://github.com/artificialwisdomai/origin/blob/main/platform/packaging/build/pytorch/Dockerfile) |  ✅ |
+| Linux Foundation | Pytorch | [Pytorch from source](https://github.com/pytorch/pytorch#from-source) | [Built!](https://github.com/artificialwisdomai/origin/blob/main/platform/packaging/build/pytorch/Dockerfile) |  ✅ / 🔰 |
 
 | Symas | [LMDB](https://git.openldap.org/openldap/openldap/-/tree/mdb.master/libraries/liblmdb) | An extremely well regarded virtual(?) [key/value store](https://git.openldap.org/openldap/openldap/-/blob/mdb.master/libraries/liblmdb/Makefile#L67) | 📛 |
 
