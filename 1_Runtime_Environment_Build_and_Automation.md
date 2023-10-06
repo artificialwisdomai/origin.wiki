@@ -8,16 +8,20 @@ This baseline runtime environment is further composed by the configuration of th
 
 Fundamental runtime dependencies:
 
-| Governance | Product | From Source | Source Complications | Done |
+| Governance | Product | From Source | Source instructions | Done |
 | --- | --- | --- | --- | --- |
 | Docker | buildx | [Docker Inc.](https://docs.docker.com/engine/install/debian/) | None | ✅ |
 | NVIDIA | CUDA | [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads) | None | ✅ | 
 | Intel | Math Kernel Libraries | [Intel Libraries](https://www.intel.com/content/www/us/en/docs/onemkl/get-started-guide/2023-0/overview.html#GUID-502B5249-50AE-4E42-966F-3A5446666E08) | Maybe, or don't build | ? |
 | Facebook | FAISS | [Facebook FAISS](https://engineering.fb.com/2017/03/29/data-infrastructure/faiss-a-library-for-efficient-similarity-search/) | [Built!](https://github.com/artificialwisdomai/origin/tree/main/platform/packaging/build/faiss) | ✅ |
 | Linux Foundation | Pytorch | [Pytorch from source](https://github.com/pytorch/pytorch#from-source) | None | [Built!](https://github.com/artificialwisdomai/origin/blob/main/platform/packaging/build/pytorch/Dockerfile) |  ✅ |
+
 | Symas | [LMDB](https://git.openldap.org/openldap/openldap/-/tree/mdb.master/libraries/liblmdb) | An extremely well regarded virtual(?) [key/value store](https://git.openldap.org/openldap/openldap/-/blob/mdb.master/libraries/liblmdb/Makefile#L67) | 📛 |
+
 | Linux Foundation | Cloud-Hypervisor | [Cloud Hypervisor built with `musl`](https://github.com/cloud-hypervisor/cloud-hypervisor/blob/main/docs/building.md#building-cloud-hypervisor) | use `cargo deb` | 📛 |
+
 | Red Hat, Inc. | virtiofsd | [build and configure virtiofsd](https://gitlab.com/virtio-fs/virtiofsd) | use `cargo deb` | 📛 |
+
 | Linux Foundation | [Istio Service Mesh](https://istio.io/latest/about/service-mesh/) | do we need to? | 📛 |
 
 * [Build an Apt Repository using Github](https://github.com/artificialwisdomai/apt.oifv.ai/blob/main/build.sh)
