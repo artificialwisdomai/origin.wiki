@@ -17,10 +17,8 @@ Fundamental runtime dependencies:
 | Linux Foundation | Pytorch | [Pytorch from source](https://github.com/pytorch/pytorch#from-source) | [Built!](https://github.com/artificialwisdomai/origin/blob/main/platform/packaging/build/pytorch/Dockerfile) |  ✅ / 🔰 |
 | Symas | [LMDB](https://git.openldap.org/openldap/openldap/-/tree/mdb.master/libraries/liblmdb) | An extremely well regarded [key/value store](https://git.openldap.org/openldap/openldap/-/blob/mdb.master/libraries/liblmdb/Makefile#L67) | unknown | 📛 |
 | Linux Foundation | Cloud-Hypervisor | [Cloud Hypervisor built with `musl`](https://github.com/cloud-hypervisor/cloud-hypervisor/blob/main/docs/building.md#building-cloud-hypervisor) | use `cargo deb` | 📛 |
-
 | Red Hat, Inc. | virtiofsd | [build and configure virtiofsd](https://gitlab.com/virtio-fs/virtiofsd) | use `cargo deb` | 📛 |
-
-| Linux Foundation | [Istio Service Mesh](https://istio.io/latest/about/service-mesh/) | do we need to? | 📛 |
+| Linux Foundation | [Istio Service Mesh](https://istio.io/latest/about/service-mesh/) | - | do we need to? | 📛 |
 
 * [Build an Apt Repository using Github](https://github.com/artificialwisdomai/apt.oifv.ai/blob/main/build.sh)
 
