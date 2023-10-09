@@ -8,17 +8,17 @@ This baseline runtime environment is further composed by the configuration of th
 
 Fundamental runtime dependencies:
 
-| Governance | Product | From Source | Source instructions | Done |
-| --- | --- | --- | --- | --- |
-| Docker | buildx | [Docker Inc.](https://docs.docker.com/engine/install/debian/) | None | ✅ |
-| NVIDIA | CUDA | [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads) | None | ✅ | 
-| Intel | Math Kernel Libraries | [Intel Libraries](https://www.intel.com/content/www/us/en/docs/onemkl/get-started-guide/2023-0/overview.html#GUID-502B5249-50AE-4E42-966F-3A5446666E08) | Maybe, or don't build | ? |
-| Facebook | FAISS | [Facebook FAISS](https://engineering.fb.com/2017/03/29/data-infrastructure/faiss-a-library-for-efficient-similarity-search/) | [Built!](https://github.com/artificialwisdomai/origin/tree/main/platform/packaging/build/faiss) | ✅ |
-| Linux Foundation | Pytorch | [Pytorch from source](https://github.com/pytorch/pytorch#from-source) | [Built!](https://github.com/artificialwisdomai/origin/blob/main/platform/packaging/build/pytorch/Dockerfile) |  ✅ / 🔰 |
-| Symas | [LMDB](https://git.openldap.org/openldap/openldap/-/tree/mdb.master/libraries/liblmdb) | An extremely well regarded [key/value store](https://git.openldap.org/openldap/openldap/-/blob/mdb.master/libraries/liblmdb/Makefile#L67) | unknown | 📛 |
-| Linux Foundation | Cloud-Hypervisor | [Cloud Hypervisor built with `musl`](https://github.com/cloud-hypervisor/cloud-hypervisor/blob/main/docs/building.md#building-cloud-hypervisor) | use `cargo deb` | 📛 |
-| Red Hat, Inc. | virtiofsd | [build and configure virtiofsd](https://gitlab.com/virtio-fs/virtiofsd) | use `cargo deb` | 📛 |
-| Linux Foundation | [Istio Service Mesh](https://istio.io/latest/about/service-mesh/) | - | do we need to? | 📛 |
+| Governance | Product | From Source | Software License | Source instructions | Done |
+| --- | --- | --- | --- | --- | --- |
+| Docker | buildx | [Docker Inc.](https://docs.docker.com/engine/install/debian/) | Apache 2.0 | None | ✅ |
+| NVIDIA | CUDA | [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads) | [Proprietary](https://docs.nvidia.com/cuda/eula/index.html) | None | ✅ | 
+| Intel | Math Kernel Libraries | [Intel Libraries](https://www.intel.com/content/www/us/en/docs/onemkl/get-started-guide/2023-0/overview.html#GUID-502B5249-50AE-4E42-966F-3A5446666E08) | [Intel Simplified](https://www.intel.com/content/www/us/en/developer/articles/license/end-user-license-agreement.html) | Maybe, or don't build | ? |
+| Facebook | FAISS | [Facebook FAISS](https://engineering.fb.com/2017/03/29/data-infrastructure/faiss-a-library-for-efficient-similarity-search/) | MIT | [Built!](https://github.com/artificialwisdomai/origin/tree/main/platform/packaging/build/faiss) | ✅ |
+| Linux Foundation | Pytorch | [Pytorch from source](https://github.com/pytorch/pytorch#from-source) | 3-clause BSD | [Built!](https://github.com/artificialwisdomai/origin/blob/main/platform/packaging/build/pytorch/Dockerfile) |  ✅ / 🔰 |
+| Symas | [LMDB](https://git.openldap.org/openldap/openldap/-/tree/mdb.master/libraries/liblmdb) | An extremely well regarded [key/value store](https://git.openldap.org/openldap/openldap/-/blob/mdb.master/libraries/liblmdb/Makefile#L67) | Open LDAP Public 2.8 | unknown | 📛 |
+| Linux Foundation | Cloud-Hypervisor | [Cloud Hypervisor built with `musl`](https://github.com/cloud-hypervisor/cloud-hypervisor/blob/main/docs/building.md#building-cloud-hypervisor) | Dual: 3-clause BSD, Apache 2.0 | use `cargo deb` | 📛 |
+| Red Hat, Inc. | virtiofsd | [build and configure virtiofsd](https://gitlab.com/virtio-fs/virtiofsd) | Dual: 3-clause BSD, Apache 2.0 | use `cargo deb` | 📛 |
+| Linux Foundation | [Istio Service Mesh](https://istio.io/latest/about/service-mesh/) | - | Apache 2.0 | do we need to? | 📛 |
 
 * [Build an Apt Repository using Github](https://github.com/artificialwisdomai/apt.oifv.ai/blob/main/build.sh)
 
@@ -32,6 +32,14 @@ https://github.com/tunib-ai/parallelformers
  CUDA 12.2
 - Intel Math Kernel Libraries
 - Facebook FAISS
+
+## Licensing
+
+Redistribution of the resulting image is limited due to proprietary licensing terms.
+
+To satisfy Intel's and nVidia's licenses, the resulting image must not only expose their library functionality, but must also include at least one of our workloads.
+
+To satisfy nVidia's license, the following notice shall be included in modifications and derivative works of sample source code distributed: "This software contains source code provided by NVIDIA Corporation."
 
 # Git action changes
 
