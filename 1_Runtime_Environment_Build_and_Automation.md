@@ -33,6 +33,44 @@ https://github.com/tunib-ai/parallelformers
 - Intel Math Kernel Libraries
 - Facebook FAISS
 
+## Kernel Command Line
+
+### 6.1 Virtualization Kernel Parameters Profile
+
+https://github.com/artificialwisdomai/origin/pull/109#pullrequestreview-1662554300
+
+These kernel options have been extensively, are correct on both AMD and Intel, and focused on virtualizataoin.
+
+| --- | --- | --- |
+| option | value | reason |
+
+| modprobe.blacklist | nouveau | ? |
+| pci | realloc =on | Answer |
+| pcie_ports | native| Answer |
+=on | pcie_ports=native usbcore.nousb | Answer |
+| vsyscall |  none | Answwer |
+ 
+intel_iommu=on,sm_on 
+amd_iommu=on amd_iommu_intr=vapic
+iommu=ptiommu.strict=1
+iommu.forcedac=1
+kvm-amd.avic=1
+kvm-amd.nested=0
+kvm-amd.npt=1
+transparent_hugepage=never
+nmi_watchdog=0
+default_hugepagesz=2M
+hugepagesz=2M
+hugepages=400000
+video=efifb:off
+iommu.passthrough=1|
+iommu.forcedac=1
+|rd.driver.pre=vfio-pci
+|pcie_port_pm=off|
+pcie_bus_perf
+|pcie_aspm=off"
+
+
 ## Licensing
 
 Redistribution of the resulting image is limited due to proprietary licensing terms.
