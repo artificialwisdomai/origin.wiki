@@ -39,17 +39,16 @@ https://github.com/tunib-ai/parallelformers
 
 https://github.com/artificialwisdomai/origin/pull/109#pullrequestreview-1662554300
 
-These kernel options have been extensively, are correct on both AMD and Intel, and focused on virtualizataoin.
+These kernel options have been extensively tested, are correct on both AMD and Intel, and focused on virtualization.
 
-| --- | --- | --- |
-| option | value | reason |
+| option | value | what it does | why we set it |
+| --- | --- | --- | --- |
+| modprobe.blacklist | nouveau | prevents `nouveau` from being loaded | interferes with nVidia proprietary module `nvidia` |
+| pci | realloc=on | forces reallocation of PCI resources | not correctly autodetected? |
+| pcie_ports | native | ? | ? |
+| usbcore.nousb | - | disables USB | ? |
+| vsyscall | none | disables vsyscalls (vDSO still works though) | hardening |
 
-| modprobe.blacklist | nouveau | ? |
-| pci | realloc =on | Answer |
-| pcie_ports | native| Answer |
-=on | pcie_ports=native usbcore.nousb | Answer |
-| vsyscall |  none | Answwer |
- 
 intel_iommu=on,sm_on 
 amd_iommu=on amd_iommu_intr=vapic
 iommu=ptiommu.strict=1
