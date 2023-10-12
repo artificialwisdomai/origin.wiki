@@ -48,26 +48,26 @@ These kernel options have been extensively tested, are correct on both AMD and I
 | pcie_ports | native | ? | ? |
 | usbcore.nousb | - | disables USB | ? |
 | vsyscall | none | disables vsyscalls (vDSO still works though) | hardening |
-
-intel_iommu=on,sm_on 
-amd_iommu=on amd_iommu_intr=vapic
-iommu=ptiommu.strict=1
-iommu.forcedac=1
-kvm-amd.avic=1
-kvm-amd.nested=0
-kvm-amd.npt=1
-transparent_hugepage=never
-nmi_watchdog=0
-default_hugepagesz=2M
-hugepagesz=2M
-hugepages=400000
-video=efifb:off
-iommu.passthrough=1|
-iommu.forcedac=1
-|rd.driver.pre=vfio-pci
-|pcie_port_pm=off|
-pcie_bus_perf
-|pcie_aspm=off"
+| intel_iommu | on,sm_on | ? | ? |
+| amd_iommu | on | ? | ? |
+| amd_iommu_intr | vapic | ? | ? |
+| iommu | ptiommu.strict=1 | ? | ? |
+| iommu.forcedac | 1 | ? | ? |
+| kvm-amd.avic | 1 | ? | ? |
+| kvm-amd.nested | 0 | ? | ? |
+| kvm-amd.npt | 1 | ? | ? |
+| transparent_hugepage | never | ? | ? |
+| nmi_watchdog | 0 | ? | ? |
+| default_hugepagesz | 2M | ? | ? |
+| hugepagesz | 2M | ? | ? |
+| hugepages | 400000 | ? | ? |
+| video | efifb:off | ? | ? |
+| iommu.passthrough | 1| | ? | ? |
+| iommu.forcedac | 1 | ? | ? |
+| rd.driver.pre | vfio-pci | ? | ? |
+| pcie_port_pm | off | ? | ? |
+| pcie_bus_perf | - | ? | ? |
+| pcie_aspm | off | ? | ? |
 
 
 ## Licensing
