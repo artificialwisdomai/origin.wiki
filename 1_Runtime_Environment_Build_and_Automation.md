@@ -45,29 +45,29 @@ These kernel options have been extensively tested, are correct on both AMD and I
 | --- | --- | --- | --- |
 | modprobe.blacklist | nouveau | prevents `nouveau` from being loaded | interferes with nVidia proprietary module `nvidia` |
 | pci | realloc=on | forces reallocation of PCI resources | not correctly autodetected? |
-| pcie_ports | native | ? | ? |
+| pcie_ports | native | force native access to PCIe services | ? |
 | usbcore.nousb | - | disables USB | ? |
 | vsyscall | none | disables vsyscalls (vDSO still works though) | hardening |
-| intel_iommu | on,sm_on | ? | ? |
-| amd_iommu | on | ? | ? |
-| amd_iommu_intr | vapic | ? | ? |
-| iommu | ptiommu.strict=1 | ? | ? |
-| iommu.forcedac | 1 | ? | ? |
-| kvm-amd.avic | 1 | ? | ? |
-| kvm-amd.nested | 0 | ? | ? |
-| kvm-amd.npt | 1 | ? | ? |
-| transparent_hugepage | never | ? | ? |
-| nmi_watchdog | 0 | ? | ? |
-| default_hugepagesz | 2M | ? | ? |
-| hugepagesz | 2M | ? | ? |
-| hugepages | 400000 | ? | ? |
-| video | efifb:off | ? | ? |
-| iommu.passthrough | 1| | ? | ? |
-| iommu.forcedac | 1 | ? | ? |
-| rd.driver.pre | vfio-pci | ? | ? |
-| pcie_port_pm | off | ? | ? |
-| pcie_bus_perf | - | ? | ? |
-| pcie_aspm | off | ? | ? |
+| intel_iommu | on,sm_on | try loading Intel IOMMU driver in scalable mode | ? |
+| amd_iommu | on | try loading AMD IOMMU driver | ? |
+| amd_iommu_intr | vapic | use virtual APIC routing when possible | accelerates virtualization |
+| iommu | pt | ? | ? |
+| iommu.strict | 1 | invalidate TLBs synchronously when DMA regions are unmapped, trading performance for isolation | hardening |
+| iommu.forcedac | 1 | force dual-address cycle for PCI resources; allocate PCI ranges in 64-bit address space when possible | ? |
+| kvm-amd.avic | 1 | force-enable AVIC for AMD KVM | required for `amd_iommu_intr=vapic` |
+| kvm-amd.nested | 0 | disable nested virtualization for AMD KVM | hardening? |
+| kvm-amd.npt | 1 | force-enable nested page tables | cargo cult; should already be enabled by default unless hardware doesn't support it |
+| transparent_hugepage | never | disable automatic transparent hugepages backing anonymous mmap | ? |
+| nmi_watchdog | 0 | disable NMI watchdog for hardlocks | ? |
+| default_hugepagesz | 2M | allocate hugepages with 2MiB size | ? |
+| hugepagesz | 2M | allocate hugepages of 2MiB size at boot | ? |
+| hugepages | 400000 | allocate 400k hugepages at boot | ? |
+| video | efifb:off | disable UEFI-compatible framebuffer | cargo cult |
+| iommu.passthrough | 1 | don't route DMA through IOMMU | performance |
+| rd.driver.pre | vfio-pci | prefer Virtual Function I/O for PCI resource access | ? |
+| pcie_port_pm | off | disable PCIe power management | performance? |
+| pcie_bus_perf | - | try to configure PCIe busses for best performance | performance |
+| pcie_aspm | off | disable PCIe power management | performance? |
 
 
 ## Licensing
