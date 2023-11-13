@@ -8,7 +8,7 @@
 | 03 | Cisco UCS C220-M4 `NON-OP` | Cisco UCS C220-M4 | beast-03 | 192.68.34.33 | `TODO` | `TODO` | `TODO` | `TODO` | `TODO` |
 | 02 | Cisco UCS C220-M4 `NON-OP` | Cisco UCS C220-M4 | beast-02 | 192.68.34.32 | `TODO` | `TODO` | `TODO` | `TODO` | `TODO` |
 | 01 | Cisco UCS C220-M4 `NON-OP` | Cisco UCS C220-M4 | beast-02 | 192.68.34.32 | `TODO` | `TODO` | `TODO` | `TODO` | `TODO` |
-
+| 00 | 8-node V100 | `TODO` | `TODO` | `TODO` | `TODO` | `TODO` | `TODO` |
 
 # Branding Scheme
 
