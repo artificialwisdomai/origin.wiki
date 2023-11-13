@@ -13,7 +13,11 @@
 | 01 | `NON-OP` Cisco UCS C220-M4 | | beast-01 | 192.68.34.21 | `TODO` | `TODO` | `TODO` | `TODO` | `TODO` | `TODO` |
 | 00 | `NON-OP` 8-node V100 | `beast-00` | 192.168.34.20 | TODO` | `TODO` | `TODO` | `TODO` | `TODO` | `TODO` |
 
-# Branding Scheme
+# Triadic Color Scheme
+| --- | --- |
+| Name | Color |
+
+# Color Scheme Pool
 
 | Name | Color |
 | --- | --- |
