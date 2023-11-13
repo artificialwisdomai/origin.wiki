@@ -1,7 +1,7 @@
 # Computelify Development Lab
 
 | ID | Model | name | IP | Processor | Memory | Network | Storage | Firmware Revision |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | ASUS ESC8000-11A | beast-06 | 192.168.34.36 | AMD Milan 7313 x 2 | `TODO` | Micron 7450 PRO 7.6TBx2 | 1.2.28 |
 | 05 | Cisco UCS C220-M5 | beast-05 | 192.68.34.35 | Intel Xeon 6140M x 2 | `TODO` | `TODO` | 4.3(2.230207) `+` C220M5.4.3.2a.0.0613231010 `+` 20.00.02.01 + 2.3.17.1014 + 5.3(2.32) |
 
