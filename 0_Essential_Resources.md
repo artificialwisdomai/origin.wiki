@@ -14,8 +14,10 @@
 | 00 | `NON-OP` 8-node V100 | `beast-00` | 192.168.34.20 | TODO` | `TODO` | `TODO` | `TODO` | `TODO` |
 
 # Triadic Color Scheme
+
+| Purpose | Color |
 | --- | --- |
-| Name | Color |
+| `TODO` | `pull from one of our fifty non-authoratitve soruces` |
 
 # Color Scheme Pool
 
