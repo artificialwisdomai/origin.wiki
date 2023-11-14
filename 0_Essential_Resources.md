@@ -13,7 +13,8 @@
 | 01 | `NON-OP` Cisco UCS C220-M4 | beast-01 | 192.68.34.21 | `TODO` | `TODO` | `TODO` | `TODO` | `TODO` |
 | 00 | `NON-OP` 8-node V100 | `beast-00` | 192.168.34.20 | TODO` | `TODO` | `TODO` | `TODO` | `TODO` |
 
-- [1] [`Micron 7450` `U.3 15mm` `NVMe`](https://www.micron.com/products/ssd/product-lines/7450)
+- [1] [`Micron 7450 PRO U.3`](https://www.micron.com/products/ssd/product-lines/7450)
+
 # Triadic Color Scheme
 
 | Purpose | Color |
